@@ -1,0 +1,18 @@
+all:
+  children:
+    webservers:
+      hosts:
+        dev-web:
+          ansible_host: localhost
+          ansible_connection: local
+          environment: development
+          
+        staging-web:
+          ansible_host: localhost
+          ansible_connection: local
+          environment: staging
+          
+        prod-web:
+          ansible_host: 192.168.82.11
+          ansible_user: ansible
+          environment: production
